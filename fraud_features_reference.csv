@@ -1,0 +1,7 @@
+Feature,Description
+Transaction Amount,Numeric amount of the transaction
+Transaction Time,Timestamp or time-of-day encoding
+Merchant Category,Categorical merchant type
+Customer Age,Customer age in years
+Account Balance,Current account balance
+Number Of Transactions Today,Count of transactions by customer today
